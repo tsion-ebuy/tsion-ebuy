@@ -20,7 +20,7 @@ I’m a data professional in Los Angeles, working on AI and data projects. I bui
 ## Skills
 
 **Languages and data:** Python, SQL, pandas, scikit-learn, Excel (VBA macros)
-**AI and cloud:** LLM integration, prompt design, AI evaluation, Amazon Bedrock, AWS Lambda, DynamoDB
+**AI and cloud:** LLM integration, prompt design, AI evaluation, Amazon Bedrock,Amazon Redshift, AWS Lambda, DynamoDB
 **Data engineering and BI:** PostgreSQL, Pentaho (ETL), Tableau, Power BI
 **Mobile:** Flutter
 
